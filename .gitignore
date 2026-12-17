@@ -1,0 +1,33 @@
+# Sanal ortam
+venv/
+.venv/
+
+# Python önbelleği
+__pycache__/
+*.pyc
+
+# Model ağırlıkları (GitHub Releases üzerinden paylaşılır)
+*.pth
+*.pt
+models/
+
+# Veri setleri
+dataset*/
+datasetYeni/
+veri_seti/
+data_split_eski_test*/
+split_dataset/
+*.zip
+
+# Program çıktıları
+reports/
+model_comparison*/
+test_error_analysis/
+confidence_analysis/
+ensemble_results/
+
+# Editör / sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

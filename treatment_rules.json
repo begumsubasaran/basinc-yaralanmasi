@@ -1,0 +1,69 @@
+{
+  "evre_1": {
+    "title": "EVRE 1",
+    "recommendations": [
+      "Bası alanı tamamen rahatlatılarak hastanın pozisyonu sık aralıklarla değiştirilmelidir.",
+      "Cildin nem dengesi korunarak aşırı kuruluk veya aşırı nemden kaçınılmalıdır.",
+      "Uygun çarşaf, örtü, destek yüzeyleri ve pozisyonlama teknikleri uygulanarak sürtünme ve kayma kuvvetleri azaltılmalıdır.",
+      "Riskin yüksek olduğu bölgelerde koruyucu bariyer kremler veya film tabaka ürünleri kullanılabilir.",
+      "Deri rengi, ısı farkı ve hassasiyet düzenli olarak değerlendirilerek yaranın durumu kontrol edilmelidir."
+    ]
+  },
+  "evre_2": {
+    "title": "EVRE 2",
+    "recommendations": [
+      "Yara bölgesi serum fizyolojik ile nazikçe temizlenir.",
+      "Nemlendirici ve koruyucu pansumanlar (hidrojel, hidrokolloid, köpük pansuman vb.) tercih edilebilir.",
+      "Yaranın kurumasını önlemek için nem dengesi korunarak uygun iyileşme ortamı sağlanmalıdır.",
+      "Bölgeye bası uygulanması kesinlikle engellenmelidir.",
+      "Enfeksiyon bulguları için düzenli takip yapılmalıdır.",
+      "Sürtünmeyi azaltan yatak ve pozisyonlama stratejileri uygulanmalıdır."
+    ]
+  },
+  "evre_3": {
+    "title": "EVRE 3",
+    "recommendations": [
+      "Debridman uygulanarak nekrotik dokular temizlenmelidir.",
+      "Yara yüzeyi uygun solüsyonlarla temizlenmelidir.",
+      "Köpük, aljinat veya hidro-fiber pansumanlar kullanılabilir.",
+      "Antimikrobiyal pansuman veya uygun antibiyotik tedavisi değerlendirilmelidir.",
+      "Tünelleşme veya cepleşme bulunan yaralarda uygun pansuman teknikleri kullanılmalıdır.",
+      "Hastanın beslenme durumu değerlendirilerek yüksek protein ve yeterli enerji alımı sağlanmalıdır.",
+      "Bası azaltıcı destek yüzeyleri önerilmektedir."
+    ]
+  },
+  "evre_4": {
+    "title": "EVRE 4",
+    "recommendations": [
+      "Geniş nekroz varlığında cerrahi debridman sıklıkla gerekli olmaktadır.",
+      "Yara yüzeyi titizlikle temizlenmelidir.",
+      "İleri pansuman sistemleri kullanılmalıdır.",
+      "Kültür sonuçlarına göre antibiyotik tedavisi değerlendirilmelidir.",
+      "Kemik veya tendon açığa çıkmışsa plastik cerrahi konsültasyonu düşünülmelidir.",
+      "Basınç tamamen ortadan kaldırılarak sık pozisyon değişikliği uygulanmalıdır.",
+      "Protein ve mikronutrient desteği sağlanmalıdır."
+    ]
+  },
+  "evrelendirilemez": {
+    "title": "EVRELENDIRILEMEZ",
+    "recommendations": [
+      "Slough veya eskar tabakası uygun yöntemlerle uzaklaştırılmalıdır.",
+      "Debridman sonrası yeniden evrelendirme yapılmalıdır.",
+      "Enfeksiyon ihtimali değerlendirilmelidir.",
+      "Nem dengesi korunmalıdır.",
+      "Uygun pansuman seçimi yapılmalıdır."
+    ]
+  },
+  "derin_doku_hasari": {
+    "title": "DERIN_DOKU_HASARI",
+    "recommendations": [
+      "Debridman uygulanarak nekrotik dokular temizlenmelidir.",
+      "Yara yüzeyi uygun solüsyonlarla temizlenmelidir.",
+      "Köpük, aljinat veya hidro-fiber pansumanlar kullanılabilir.",
+      "Antimikrobiyal pansuman veya uygun antibiyotik tedavisi değerlendirilmelidir.",
+      "Tünelleşme veya cepleşme bulunan yaralarda uygun pansuman teknikleri kullanılmalıdır.",
+      "Hastanın beslenme durumu değerlendirilerek yüksek protein ve yeterli enerji alımı sağlanmalıdır.",
+      "Bası azaltıcı destek yüzeyleri önerilmektedir."
+    ]
+  }
+}
